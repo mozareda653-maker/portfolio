@@ -18358,7 +18358,7 @@ react-router/dist/development/index.mjs:
 */
 </script>
 
-<script>window.MV_VIDEOS=[{"src": "vid-cafe.mp4?v=3", "poster": "vid-cafe.jpg?v=3", "title": "بُنّ الصباح", "desc": "كافيه · مشروب مثلج وكرواسون", "store": null}, {"src": "vid-jewel.mp4?v=3", "poster": "vid-jewel.jpg?v=3", "title": "أثر", "desc": "فضة مطروقة يدويًا", "store": null}, {"src": "vid-food.mp4?v=3", "poster": "vid-food.jpg?v=3", "title": "كرنش", "desc": "دجاج مقرمش · وجبة", "store": null}, {"src": "vid-fashion.mp4?v=3", "poster": "vid-fashion.jpg?v=3", "title": "ظِل", "desc": "ملابس ستريت وير", "store": null}, {"src": "vid-sa.mp4?v=3", "poster": "vid-sa.jpg?v=3", "title": "واحة", "desc": "تمر وقهوة وضيافة · براند سعودي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-saudi.html"}, {"src": "vid-ku.mp4?v=3", "poster": "vid-ku.jpg?v=3", "title": "ديرة", "desc": "عود وعطور · براند كويتي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-kuwait.html"}];</script><script>(function(){
+<script>window.MV_VIDEOS=[{"src": "vid-cafe.mp4?v=4", "poster": "vid-cafe.jpg?v=4", "title": "بُنّ الصباح", "desc": "كافيه · مشروب مثلج وكرواسون", "store": null}, {"src": "vid-jewel.mp4?v=4", "poster": "vid-jewel.jpg?v=4", "title": "أثر", "desc": "فضة مطروقة يدويًا", "store": null}, {"src": "vid-food.mp4?v=4", "poster": "vid-food.jpg?v=4", "title": "كرنش", "desc": "دجاج مقرمش · وجبة", "store": null}, {"src": "vid-fashion.mp4?v=4", "poster": "vid-fashion.jpg?v=4", "title": "ظِل", "desc": "ملابس ستريت وير", "store": null}, {"src": "vid-sa.mp4?v=4", "poster": "vid-sa.jpg?v=4", "title": "واحة", "desc": "تمر وقهوة وضيافة · براند سعودي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-saudi.html"}, {"src": "vid-ku.mp4?v=4", "poster": "vid-ku.jpg?v=4", "title": "ديرة", "desc": "عود وعطور · براند كويتي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-kuwait.html"}];</script><script>(function(){
 var WA='201040544595';
 var VIDS=window.MV_VIDEOS||[];
 var PK={start:{n:'ابدأ',p:3500,u:'مرة واحدة',d:'متجر جاهز بتصميم خاص بالبراند'},go:{n:'انطلق',p:8500,u:'مرة واحدة',d:'متجر + محتوى وفكرة بيع مخصصة'},month:{n:'إدارة شهرية',p:2000,u:'كل شهر',d:'إضافة وتعديل منتجات ومحتوى ومتابعة'}};
@@ -18420,5 +18420,21 @@ function init(){
  $('od-b3').onclick=function(){go(2)};
  upd();return true}
 var tries=0,iv=setInterval(function(){tries++;if(init()||tries>100)clearInterval(iv)},100);
+})();
+
+(function(){
+var tries=0;
+function card(o){return '<article class="pf-work gulf-w" style="--acc:'+o.ac+';"><div class="pf-stage"><span class="pf-num"><bdi>'+o.n+'</bdi></span><figure class="pf-phone" style="--acc:'+o.ac+';"><div class="pf-screen"><img src="'+o.img+'" alt="'+o.alt+'" loading="lazy"></div></figure><figure class="pf-phone" style="--acc:'+o.ac+';"><div class="pf-screen"><img src="'+o.img2+'" alt="'+o.alt+'" loading="lazy"></div></figure></div><div class="pf-body"><div class="pf-head"><b class="pf-name">'+o.name+'</b><span class="pf-niche">'+o.niche+'</span><span class="pf-sample">نموذج تجريبي</span></div><p class="pf-idea">الفكرة: <b>'+o.idea+'</b></p><p class="pf-tag">'+o.tag+'</p><p class="pf-vibe">'+o.vibe+'</p><a class="file-button" data-variant="secondary" href="'+o.url+'" target="_blank" rel="noopener noreferrer"><span>جرّب المتجر بنفسك ↗</span></a></div></article>'}
+function run(){
+ var h=[].slice.call(document.querySelectorAll('h2')).filter(function(x){return x.textContent.indexOf('4 متاجر')>-1})[0];
+ var grid=document.querySelector('#works .pf-works');
+ if(!h||!grid){if(tries++<60)setTimeout(run,300);return}
+ if(grid.querySelector('.gulf-w'))return;
+ var B='https://mozareda653-maker.github.io/portfolio/';
+ grid.insertAdjacentHTML('beforeend',card({ac:'#b8782a',n:'05',img:'sa1.jpg',img2:'sa2.jpg',alt:'متجر واحة التجريبي',name:'واحة',niche:'تمر وقهوة وضيافة · براند سعودي',idea:'جهّز ضيافتك بضغطة',tag:'متجر تجريبي بأسعار بالريال السعودي. السلة وطلب واتساب جاهزين.',vibe:'ألوان دافية بطابع الضيافة السعودية.',url:B+'store-saudi.html'})+card({ac:'#c9974a',n:'06',img:'ku1.jpg',img2:'ku3.jpg',alt:'متجر ديرة التجريبي',name:'ديرة',niche:'عود وعطور وبخور · براند كويتي',idea:'اختار ريحتك',tag:'متجر تجريبي بأسعار بالدينار الكويتي. السلة وطلب واتساب جاهزين.',vibe:'داكن فاخر بلمسة ذهبية.',url:B+'store-kuwait.html'}));
+ var w=document.createTreeWalker(document.body,4),n,L=[];while(n=w.nextNode())L.push(n);
+ L.forEach(function(n){var t=n.textContent;if(n.parentElement.closest('script,style'))return;var r=t.replace('4 متاجر نموذجية','6 متاجر نموذجية').replace('4 متاجر، 4 أفكار مختلفة','6 متاجر، 6 أفكار مختلفة').replace('المتاجر الأربعة','المتاجر الستة');if(r!==t)n.textContent=r});
+}
+if(document.readyState!=='loading')setTimeout(run,600);else document.addEventListener('DOMContentLoaded',function(){setTimeout(run,600)});
 })();
 </script></body></html>
