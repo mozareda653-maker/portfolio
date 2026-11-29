@@ -18356,4 +18356,21 @@ react-router/dist/development/index.mjs:
    * @license MIT
    *)
 */
-</script></body></html>
+</script>
+<section id="videos" class="mv-sec" dir="rtl"><style>
+.mv-sec{background:#14100d;color:#fff;padding:56px 18px 64px;font-family:'Noto Kufi Arabic','Noto Sans',system-ui,sans-serif;text-align:center}
+.mv-sec h2{margin:0 0 10px;font-size:30px;font-weight:900}.mv-sec h2 em{color:#e36d42;font-style:normal}
+.mv-sec p{margin:0 auto 28px;max-width:560px;color:#d9cfc7;font-size:16px;line-height:1.8}
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:0 auto}
+.mv-card{background:#1f1914;border:1px solid #3a2f27;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.mv-card video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
+.mv-t{padding:12px 14px 16px;display:flex;flex-direction:column;gap:4px}.mv-t b{font-size:18px}.mv-t span{font-size:14px;color:#cdbfb4}
+.mv-note{margin-top:22px;font-size:13px;color:#a89a8f}
+</style>
+<h2>فيديوهات <em>موشن جرافيك</em></h2>
+<p>نماذج تصميم وموشن اتعملت بالكود لبراندات تجريبية، عشان تشوف مستوى الشغل. مش شغل لعملاء حقيقيين.</p>
+<div class="mv-grid"><div class="mv-card"><video src="vid-nova.mp4" poster="vid-nova.jpg" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>NOVA</b><span>سماعات · إعلان بموشن نيون</span></div></div><div class="mv-card"><video src="vid-cafe.mp4" poster="vid-cafe.jpg" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>بُنّ الصباح</b><span>كافيه · منيو وتحميص</span></div></div><div class="mv-card"><video src="vid-lumea.mp4" poster="vid-lumea.jpg" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>LUMEA</b><span>عناية بالبشرة · منتج وسيروم</span></div></div><div class="mv-card"><video src="vid-fit.mp4" poster="vid-fit.jpg" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>FITPULSE</b><span>جيم ولياقة · تحدّي تدريب</span></div></div></div>
+<div class="mv-note">كل البراندات في الفيديوهات تجريبية للعرض فقط.</div>
+<script>(function(){var v=document.querySelectorAll('.mv-card video');if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.6});v.forEach(function(x){io.observe(x)})})();</script>
+</section>
+</body></html>
