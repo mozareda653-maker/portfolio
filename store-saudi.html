@@ -1,0 +1,63 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>واحة | متجر تجريبي</title>
+<style>
+:root{--bg:#fbf5ea;--ink:#2a1c10;--ac:#b8782a;--acink:#fff;--card:#fff;--line:#e6d8c0;--mut:#7a6650}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif;line-height:1.7}
+.demo{background:var(--ac);color:var(--acink);text-align:center;font-size:13px;font-weight:800;padding:7px 10px}
+header.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{font-size:24px;font-weight:900;letter-spacing:.5px}.logo small{display:block;font-size:11px;font-weight:600;color:var(--mut);margin-top:-6px}
+.cartbtn{position:relative;border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-weight:800;cursor:pointer}.cartbtn b{position:absolute;top:-8px;left:-6px;min-width:22px;height:22px;border-radius:11px;background:var(--ac);color:var(--acink);font-size:12px;display:grid;place-items:center;padding:0 5px}
+.hero{position:relative;min-height:70vh;display:flex;align-items:flex-end;background:#000 url(sa1.jpg) center/cover;color:#fff}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),rgba(0,0,0,.05) 65%)}
+.hero div{position:relative;padding:28px 18px 34px;max-width:640px}.hero h1{margin:0 0 8px;font-size:40px;line-height:1.25;font-weight:900}.hero p{margin:0 0 18px;font-size:17px;opacity:.92}
+.btn{display:inline-block;border:0;border-radius:14px;padding:13px 22px;background:var(--ac);color:var(--acink);font:inherit;font-weight:900;font-size:16px;cursor:pointer;text-decoration:none}.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btn.wa{background:#128c4a;color:#fff}.btn.block{display:block;width:100%;text-align:center}
+main{max-width:1080px;margin:0 auto;padding:30px 16px 60px}h2{font-size:26px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 18px;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr);gap:16px}.hero h1{font-size:56px}.hero div{padding:40px 8vw 50px}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.pi{aspect-ratio:4/5;background-size:cover;background-repeat:no-repeat}
+.pb{padding:12px;display:flex;flex-direction:column;gap:4px;flex:1}.pb b{font-size:16px}.pb span{font-size:12.5px;color:var(--mut);flex:1}.pr{font-weight:900;font-size:17px;margin:4px 0 8px}.pr small{font-weight:600;color:var(--mut);font-size:11px}.pb .btn{padding:10px;font-size:14px;border-radius:12px}
+.info{display:grid;gap:12px;margin-top:34px;grid-template-columns:1fr}@media(min-width:760px){.info{grid-template-columns:repeat(3,1fr)}}.info div{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card)}.info b{display:block;margin-bottom:2px}.info span{font-size:13.5px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:22px 16px 34px;text-align:center;font-size:13px;color:var(--mut)}footer a{color:var(--ink);font-weight:800}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40;display:none}.ov.on{display:block}
+.dr{position:fixed;top:0;bottom:0;left:0;width:min(440px,100%);background:var(--bg);z-index:50;transform:translateX(-102%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:8px 0 30px rgba(0,0,0,.3)}.dr.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}.dh b{font-size:19px}.x{border:0;background:transparent;color:var(--ink);font-size:28px;cursor:pointer;line-height:1}
+.db{flex:1;overflow:auto;padding:14px 16px}.df{padding:14px 16px;border-top:1px solid var(--line)}
+.li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.li i{width:60px;height:72px;border-radius:10px;background-size:cover;flex:none}.li div{flex:1}.li b{display:block;font-size:14.5px}.li span{font-size:13px;color:var(--mut)}
+.q{display:flex;align-items:center;gap:8px}.q button{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font-weight:900;font-size:18px;margin-bottom:10px}
+.f{display:block;margin-bottom:12px;font-size:13.5px;font-weight:800}.f input,.f textarea{display:block;width:100%;margin-top:5px;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:500}.f input:focus,.f textarea:focus{outline:3px solid var(--ac)}
+.err{color:#d6453b;font-size:13.5px;font-weight:700;min-height:20px;margin:0 0 8px}.row{display:flex;gap:10px}.row .btn{flex:1}.empty{text-align:center;color:var(--mut);padding:40px 0}
+.sum{border:1px dashed var(--line);border-radius:14px;padding:10px 14px;font-size:14px}.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}.fine{font-size:12.5px;color:var(--mut);margin:10px 0}
+</style></head><body>
+<div class="demo">متجر تجريبي لعرض الشغل. المنتجات والأسعار أمثلة، ومفيش طلب حقيقي بيتنفذ.</div>
+<header class="top"><div class="logo">واحة<small>تمر وقهوة وضيافة · براند تجريبي</small></div><button class="cartbtn" id="cb" aria-label="السلة">السلة <b id="cc">0</b></button></header>
+<section class="hero"><div><h1>يا هلا بضيفك</h1><p>تمر فاخر وقهوة وضيافة جاهزة لبيتك.</p><a class="btn" href="#shop">تسوّق الحين</a></div></section>
+<main id="shop"><h2>منتجات واحة</h2><p class="sub">أمثلة منتجات لعرض شكل المتجر. الأسعار تجريبية بالريال السعودي.</p><div class="grid" id="g"></div>
+<div class="info"><div><b>الطلب عبر واتساب</b><span>تكمل الطلب وتوصلك رسالة جاهزة تبعتها بنفسك.</span></div><div><b>الدفع عند الاستلام</b><span>طريقة الدفع اللي تظهر في الطلب التجريبي.</span></div><div><b>الشحن</b><span>يتحدد بعد تأكيد الطلب. مفيش وعود بمواعيد في النسخة التجريبية.</span></div></div></main>
+<footer>هذا متجر تجريبي من شغل بهجة | Bahga Studio. الصور توضيحية، والأسعار أمثلة. <br><a href="index.html#videos">الرجوع للبورتفوليو</a></footer>
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-label="السلة"><div class="dh"><b id="dt">سلتك</b><button class="x" id="dx" aria-label="إغلاق">×</button></div><div class="db" id="db"></div><div class="df" id="df"></div></aside>
+<script>
+var CUR='ر.س',WA='201040544595',BRAND='واحة',IMG='x'.split(',');
+var PR=[{"n": "طقم قهوة وتمر", "d": "دلة وفناجين مع تمر مختار.", "p": 240, "img": "sa1.jpg", "z": 100, "pos": "50% 50%"}, {"n": "علبة تمر هدية", "d": "علبة تمر فاخر للإهداء.", "p": 120, "img": "sa2.jpg", "z": 100, "pos": "50% 50%"}, {"n": "طقم الضيافة", "d": "تشكيلة ضيافة للمجلس.", "p": 190, "img": "sa3.jpg", "z": 100, "pos": "50% 50%"}, {"n": "تمر مختار", "d": "تمر بتغليف أنيق.", "p": 85, "img": "sa2.jpg", "z": 190, "pos": "50% 60%"}];
+var cart={},step=1,$=function(i){return document.getElementById(i)};
+function f(n){return n.toLocaleString('en-US')+' '+CUR}
+function esc(s){return String(s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+$('g').innerHTML=PR.map(function(p,i){return '<div class="pc"><div class="pi" role="img" aria-label="'+esc(p.n)+'" style="background-image:url('+p.img+');background-size:'+p.z+'%;background-position:'+p.pos+'"></div><div class="pb"><b>'+esc(p.n)+'</b><span>'+esc(p.d)+'</span><div class="pr">'+f(p.p)+' <small>سعر تجريبي</small></div><button class="btn" data-a="'+i+'">أضف للسلة</button></div></div>'}).join('');
+function cnt(){var c=0;for(var k in cart)c+=cart[k];return c}
+function sub(){var t=0;for(var k in cart)t+=cart[k]*PR[k].p;return t}
+function open_(){$('dr').classList.add('on');$('ov').classList.add('on');render()}
+function close_(){$('dr').classList.remove('on');$('ov').classList.remove('on')}
+$('g').onclick=function(e){var a=e.target.getAttribute&&e.target.getAttribute('data-a');if(a===null||a===undefined)return;cart[a]=(cart[a]||0)+1;step=1;upd();open_()};
+$('cb').onclick=function(){step=1;open_()};$('dx').onclick=close_;$('ov').onclick=close_;document.addEventListener('keydown',function(e){if(e.key==='Escape')close_()});
+function upd(){$('cc').textContent=cnt()}
+function render(){var db=$('db'),df=$('df');var keys=Object.keys(cart).filter(function(k){return cart[k]>0});
+ if(!keys.length){$('dt').textContent='سلتك';db.innerHTML='<div class="empty">السلة فاضية. أضف منتج من المتجر.</div>';df.innerHTML='<button class="btn ghost block" id="cl">كمّل التسوق</button>';$('cl').onclick=close_;return}
+ if(step===1){$('dt').textContent='سلتك';db.innerHTML=keys.map(function(k){var p=PR[k];return '<div class="li"><i style="background-image:url('+p.img+');background-size:'+p.z+'%;background-position:'+p.pos+'"></i><div><b>'+esc(p.n)+'</b><span>'+f(p.p)+'</span></div><div class="q"><button data-m="'+k+'" aria-label="نقص">−</button><b>'+cart[k]+'</b><button data-pl="'+k+'" aria-label="زوّد">+</button></div></div>'}).join('');
+  df.innerHTML='<div class="tot"><span>المجموع</span><span>'+f(sub())+'</span></div><p class="fine">الشحن يتحدد بعد تأكيد الطلب.</p><button class="btn block" id="n1">إكمال الطلب</button>';$('n1').onclick=function(){step=2;render()}}
+ else if(step===2){$('dt').textContent='بيانات التوصيل';db.innerHTML='<label class="f">الاسم<input id="fn" autocomplete="name"></label><label class="f">رقم الجوال<input id="fp" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx"></label><label class="f">المدينة والحي<input id="fc"></label><label class="f">ملاحظات (اختياري)<textarea id="fo" rows="2"></textarea></label><p class="err" role="alert" id="fe"></p>';
+  df.innerHTML='<div class="row"><button class="btn ghost" id="b2">رجوع</button><button class="btn" id="n2">مراجعة الطلب</button></div>';$('b2').onclick=function(){step=1;render()};
+  $('n2').onclick=function(){var n=$('fn').value.trim(),p=$('fp').value.replace(/[\s\-]/g,''),c=$('fc').value.trim();if(!n){$('fe').textContent='اكتب اسمك.';return}if(!/^\+?\d{8,14}$/.test(p)){$('fe').textContent='اكتب رقم جوال صحيح (أرقام فقط).';return}if(!c){$('fe').textContent='اكتب المدينة والحي.';return}window._o={n:n,p:p,c:c,o:$('fo').value.trim()};step=3;render()}}
+ else{$('dt').textContent='مراجعة الطلب';var o=window._o;var rows=keys.map(function(k){return '<div><span>'+esc(PR[k].n)+' × '+cart[k]+'</span><b>'+f(PR[k].p*cart[k])+'</b></div>'}).join('');
+  db.innerHTML='<div class="sum">'+rows+'<div><span>المجموع</span><b>'+f(sub())+'</b></div></div><div class="sum" style="margin-top:10px"><div><span>الاسم</span><b>'+esc(o.n)+'</b></div><div><span>الجوال</span><b dir="ltr">'+esc(o.p)+'</b></div><div><span>العنوان</span><b>'+esc(o.c)+'</b></div><div><span>الدفع</span><b>عند الاستلام</b></div></div><p class="fine">هذا متجر تجريبي. مفيش دفع ولا تنفيذ فعلي، والزر يفتح واتساب برسالة جاهزة وانت اللي تبعتها.</p>';
+  var L=['السلام عليكم، طلب تجريبي من متجر '+BRAND+' (متجر تجريبي من بهجة | Bahga Studio):'];keys.forEach(function(k){L.push('- '+PR[k].n+' × '+cart[k]+' = '+f(PR[k].p*cart[k]))});L.push('المجموع: '+f(sub()));L.push('الاسم: '+o.n);L.push('الجوال: '+o.p);L.push('العنوان: '+o.c);if(o.o)L.push('ملاحظات: '+o.o);L.push('الدفع: عند الاستلام');
+  df.innerHTML='<div class="row"><button class="btn ghost" id="b3">تعديل</button><a class="btn wa" id="wa" target="_blank" rel="noopener" href="https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n'))+'">ابعت الطلب على واتساب</a></div>';$('b3').onclick=function(){step=2;render()}}}
+$('db').onclick=function(e){var m=e.target.getAttribute('data-m'),p=e.target.getAttribute('data-pl');if(m!==null){cart[m]=Math.max(0,cart[m]-1)}else if(p!==null){cart[p]++}else return;upd();render()};
+</script></body></html>

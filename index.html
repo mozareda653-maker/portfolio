@@ -18357,20 +18357,68 @@ react-router/dist/development/index.mjs:
    *)
 */
 </script>
-<section id="videos" class="mv-sec" dir="rtl"><style>
-.mv-sec{background:#14100d;color:#fff;padding:56px 18px 64px;font-family:'Cairo','Noto Kufi Arabic',system-ui,sans-serif;text-align:center}
-.mv-sec h2{margin:0 0 10px;font-size:30px;font-weight:900}.mv-sec h2 em{color:#e36d42;font-style:normal}
-.mv-sec p{margin:0 auto 28px;max-width:560px;color:#d9cfc7;font-size:16px;line-height:1.8}
-.mv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:1100px;margin:0 auto}
-.mv-card{background:#1f1914;border:1px solid #3a2f27;border-radius:22px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.35)}
-.mv-card video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}
-.mv-t{padding:12px 14px 16px;display:flex;flex-direction:column;gap:4px}.mv-t b{font-size:18px}.mv-t span{font-size:14px;color:#cdbfb4}
-.mv-note{margin-top:22px;font-size:13px;color:#a89a8f}
-</style>
-<h2>فيديوهات <em>إعلانية</em> بحركة سينمائية</h2>
-<p>نماذج فيديو اتعملت لبراندات تجريبية، عشان تشوف مستوى الشغل. مش شغل لعملاء حقيقيين.</p>
-<div class="mv-grid"><div class="mv-card"><video src="vid-cafe.mp4?v=2" poster="vid-cafe.jpg?v=2" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>بُنّ الصباح</b><span>كافيه · مشروب مثلج وكرواسون</span></div></div><div class="mv-card"><video src="vid-jewel.mp4?v=2" poster="vid-jewel.jpg?v=2" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>أثر</b><span>فضة مطروقة يدويًا</span></div></div><div class="mv-card"><video src="vid-food.mp4?v=2" poster="vid-food.jpg?v=2" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>كرنش</b><span>دجاج مقرمش · وجبة</span></div></div><div class="mv-card"><video src="vid-fashion.mp4?v=2" poster="vid-fashion.jpg?v=2" muted loop playsinline preload="metadata" controls></video><div class="mv-t"><b>ظِل</b><span>ملابس ستريت وير</span></div></div></div>
-<div class="mv-note">كل البراندات في الفيديوهات تجريبية للعرض فقط · بهجة | Bahga Studio</div>
-<script>(function(){var v=document.querySelectorAll('.mv-card video');if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.6});v.forEach(function(x){io.observe(x)})})();</script>
-</section>
-</body></html>
+
+<script>window.MV_VIDEOS=[{"src": "vid-cafe.mp4?v=3", "poster": "vid-cafe.jpg?v=3", "title": "بُنّ الصباح", "desc": "كافيه · مشروب مثلج وكرواسون", "store": null}, {"src": "vid-jewel.mp4?v=3", "poster": "vid-jewel.jpg?v=3", "title": "أثر", "desc": "فضة مطروقة يدويًا", "store": null}, {"src": "vid-food.mp4?v=3", "poster": "vid-food.jpg?v=3", "title": "كرنش", "desc": "دجاج مقرمش · وجبة", "store": null}, {"src": "vid-fashion.mp4?v=3", "poster": "vid-fashion.jpg?v=3", "title": "ظِل", "desc": "ملابس ستريت وير", "store": null}, {"src": "vid-sa.mp4?v=3", "poster": "vid-sa.jpg?v=3", "title": "واحة", "desc": "تمر وقهوة وضيافة · براند سعودي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-saudi.html"}, {"src": "vid-ku.mp4?v=3", "poster": "vid-ku.jpg?v=3", "title": "ديرة", "desc": "عود وعطور · براند كويتي تجريبي", "store": "https://mozareda653-maker.github.io/portfolio/store-kuwait.html"}];</script><script>(function(){
+var WA='201040544595';
+var VIDS=window.MV_VIDEOS||[];
+var PK={start:{n:'ابدأ',p:3500,u:'مرة واحدة',d:'متجر جاهز بتصميم خاص بالبراند'},go:{n:'انطلق',p:8500,u:'مرة واحدة',d:'متجر + محتوى وفكرة بيع مخصصة'},month:{n:'إدارة شهرية',p:2000,u:'كل شهر',d:'إضافة وتعديل منتجات ومحتوى ومتابعة'}};
+function fmt(n){return n.toLocaleString('en-US')}
+function el(h){var d=document.createElement('div');d.innerHTML=h;return d.firstElementChild}
+function videosHTML(){
+ var cards=VIDS.map(function(v){return '<div class="mv-card"><video src="'+v.src+'" poster="'+v.poster+'" muted loop playsinline preload="metadata" controls aria-label="'+v.title+'"></video><div class="mv-t"><b>'+v.title+'</b><span>'+v.desc+'</span>'+(v.store?'<a class="mv-store" href="'+v.store+'">جرّب المتجر التجريبي ↗</a>':'')+'</div></div>'}).join('');
+ return '<section id="videos" class="pf-sec mv-sec"><span class="pf-seckick">الفيديوهات</span><h2 class="pf-h2">'+VIDS.length+' فيديوهات إعلانية بحركة سينمائية</h2><p class="mv-lead">نماذج لبراندات تجريبية عشان تشوف مستوى الشغل. مش شغل لعملاء حقيقيين.</p><div class="mv-grid">'+cards+'</div><p class="mv-note">كل البراندات في الفيديوهات تجريبية للعرض فقط، والأسعار المكتوبة فيها أمثلة توضيحية.</p></section>'}
+function orderHTML(){
+ var pk=['start','go','month'].map(function(k){var o=PK[k];return '<label class="od-pk" data-k="'+k+'"><input type="checkbox" name="pk" value="'+k+'"><span class="od-pkbody"><b>'+o.n+'</b><span>'+o.d+'</span><em>ابتداءً من '+fmt(o.p)+' ج.م <small>'+o.u+'</small></em></span><i class="od-tick" aria-hidden="true"></i></label>'}).join('');
+ return '<section id="order" class="pf-sec od-sec"><span class="pf-seckick">اطلب باقتك</span><h2 class="pf-h2">من الاختيار للواتساب في 3 خطوات</h2>'+
+ '<ol class="od-steps" aria-label="خطوات الطلب"><li class="on" data-s="1">الباقة</li><li data-s="2">بياناتك</li><li data-s="3">المراجعة</li></ol>'+
+ '<div class="od-box"><div class="od-pane" data-p="1"><p class="od-help">اختار باقة (ممكن تضيف الإدارة الشهرية معاها). باقة انطلق فيها كل اللي في ابدأ.</p><div class="od-pks">'+pk+'</div><p class="od-err" role="alert" id="od-e1"></p><div class="od-total">الإجمالي: <b id="od-t">0</b> ج.م <small id="od-tn">ابتداءً من</small></div><button type="button" class="od-btn" id="od-n1">كمّل</button></div>'+
+ '<div class="od-pane" data-p="2" hidden><label class="od-f">اسمك<input id="od-name" autocomplete="name" placeholder="مثال: أحمد"></label><label class="od-f">اسم البراند<input id="od-brand" placeholder="اسم متجرك أو براندك"></label><label class="od-f">بتبيع إيه؟<input id="od-act" placeholder="مثال: ملابس، إكسسوارات موبايل، أكل"></label><label class="od-f">ملاحظات (اختياري)<textarea id="od-note" rows="3" placeholder="فكرة، ألوان، أو أي حاجة تحب نعرفها"></textarea></label><p class="od-err" role="alert" id="od-e2"></p><div class="od-row"><button type="button" class="od-btn od-ghost" id="od-b2">رجوع</button><button type="button" class="od-btn" id="od-n2">راجع الطلب</button></div></div>'+
+ '<div class="od-pane" data-p="3" hidden><div class="od-sum" id="od-sum"></div><p class="od-fine">دي أسعار بداية، والسعر النهائي بيتحدد بعد ما نراجع طلبك. مفيش دفع هنا. هتفتح واتساب برسالة جاهزة وانت اللي تبعتها. مفيش وعود بمبيعات أو أرباح.</p><div class="od-row"><button type="button" class="od-btn od-ghost" id="od-b3">تعديل</button><a class="od-btn od-wa" id="od-wa" target="_blank" rel="noopener" href="#">ابعت الطلب على واتساب</a></div></div></div></section>'}
+function css(){return '\
+.mv-lead,.mv-note{color:var(--ink,#14100d);opacity:.72;font-size:15px;line-height:1.8;margin:0 0 16px}.mv-note{font-size:13px;margin:16px 0 0}\
+.mv-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:720px){.mv-grid{grid-template-columns:repeat(3,1fr);gap:16px}}\
+.mv-card{background:#14100d;color:#fff;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(20,16,13,.18)}\
+.mv-card video{display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover}\
+.mv-t{padding:10px 12px 14px;display:flex;flex-direction:column;gap:3px}.mv-t b{font-size:16px}.mv-t span{font-size:12.5px;color:#cdbfb4}\
+.mv-store{margin-top:6px;color:#ff8a4d;font-weight:800;font-size:13px;text-decoration:none}\
+.od-steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 14px}.od-steps li{flex:1;text-align:center;font-size:13px;font-weight:800;padding:9px 4px;border-radius:12px;background:rgba(20,16,13,.06);color:rgba(20,16,13,.55)}.od-steps li.on{background:var(--ink,#14100d);color:#fff}.od-steps li.done{background:var(--or,#ff5a00);color:#fff}\
+.od-box{background:#fff;border:1px solid rgba(20,16,13,.12);border-radius:20px;padding:16px}\
+.od-help{margin:0 0 12px;font-size:14px;line-height:1.7;color:rgba(20,16,13,.75)}\
+.od-pks{display:flex;flex-direction:column;gap:10px}\
+.od-pk{position:relative;display:block;border:2px solid rgba(20,16,13,.14);border-radius:16px;padding:14px 14px 14px 46px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}\
+.od-pk input{position:absolute;opacity:0;inset:0;cursor:pointer}.od-pk.sel{border-color:var(--or,#ff5a00);background:rgba(255,90,0,.06)}.od-pk:focus-within{outline:3px solid rgba(255,90,0,.35)}\
+.od-pkbody{display:flex;flex-direction:column;gap:4px}.od-pkbody b{font-size:18px}.od-pkbody span{font-size:13.5px;color:rgba(20,16,13,.7)}.od-pkbody em{font-style:normal;font-weight:800;font-size:15px;color:var(--ink,#14100d)}.od-pkbody small{font-weight:500;color:rgba(20,16,13,.6)}\
+.od-tick{position:absolute;left:14px;top:50%;margin-top:-12px;width:24px;height:24px;border-radius:50%;border:2px solid rgba(20,16,13,.25)}.od-pk.sel .od-tick{background:var(--or,#ff5a00);border-color:var(--or,#ff5a00);box-shadow:inset 0 0 0 5px #fff}\
+.od-total{margin:14px 0 4px;font-size:15px}.od-total b{font-size:26px}.od-total small{color:rgba(20,16,13,.6)}\
+.od-f{display:block;margin:0 0 12px;font-size:13.5px;font-weight:800}.od-f input,.od-f textarea{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:12px;border:1.5px solid rgba(20,16,13,.2);border-radius:12px;font:inherit;font-weight:500;font-size:15px;background:#fff;color:inherit}.od-f input:focus,.od-f textarea:focus{outline:3px solid rgba(255,90,0,.3);border-color:var(--or,#ff5a00)}\
+.od-err{color:#b3261e;font-size:13.5px;font-weight:700;min-height:20px;margin:6px 0}\
+.od-btn{display:block;width:100%;box-sizing:border-box;text-align:center;text-decoration:none;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:800;font-size:16px;background:var(--or,#ff5a00);color:#fff;cursor:pointer;margin-top:6px}.od-btn:focus-visible{outline:3px solid rgba(20,16,13,.4)}\
+.od-ghost{background:rgba(20,16,13,.07);color:var(--ink,#14100d)}.od-wa{background:#128c4a}.od-row{display:flex;gap:10px}.od-row .od-btn{flex:1}.od-row .od-ghost{flex:.6}\
+.od-sum{border:1px dashed rgba(20,16,13,.25);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.9}.od-sum div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(20,16,13,.07);padding:4px 0}.od-sum div:last-child{border-bottom:0}.od-sum span{color:rgba(20,16,13,.6)}.od-sum b{text-align:left}\
+.od-fine{font-size:12.5px;line-height:1.8;color:rgba(20,16,13,.65);margin:10px 0}'}
+function init(){
+ var packs=null;document.querySelectorAll('.pf-seckick').forEach(function(k){if(k.textContent.trim()==='الباقات')packs=k.parentElement});
+ var works=document.getElementById('works');if(!packs||!works||document.getElementById('order'))return false;
+ var st=document.createElement('style');st.textContent=css();document.head.appendChild(st);
+ var v=el(videosHTML());works.parentNode.insertBefore(v,works.nextSibling);
+ var o=el(orderHTML());packs.parentNode.insertBefore(o,packs.nextSibling);
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else e.target.pause()})},{threshold:.6});v.querySelectorAll('video').forEach(function(x){io.observe(x)})}
+ var cur=1,$=function(i){return document.getElementById(i)};
+ function go(n){cur=n;o.querySelectorAll('.od-pane').forEach(function(p){p.hidden=(+p.dataset.p!==n)});o.querySelectorAll('.od-steps li').forEach(function(li){var s=+li.dataset.s;li.className=s===n?'on':(s<n?'done':'')})}
+ function chosen(){return [].slice.call(o.querySelectorAll('input[name=pk]:checked')).map(function(i){return i.value})}
+ function total(){var c=chosen(),t=0,m=0;c.forEach(function(k){if(k==='month')m=PK.month.p;else t+=PK[k].p});return {once:t,month:m}}
+ function upd(){var c=chosen();o.querySelectorAll('.od-pk').forEach(function(l){l.classList.toggle('sel',c.indexOf(l.dataset.k)>-1)});var t=total();var parts=[];if(t.once)parts.push(fmt(t.once));if(t.month)parts.push(fmt(t.month));$('od-t').textContent=parts.length?parts.join(' + '):'0';$('od-tn').textContent=c.length?(t.month&&t.once?'ابتداءً من (مرة واحدة + شهريًا)':(t.month?'ابتداءً من، شهريًا':'ابتداءً من، مرة واحدة')):'ابتداءً من'}
+ o.addEventListener('change',function(e){if(e.target.name!=='pk')return;if(e.target.checked&&(e.target.value==='start'||e.target.value==='go')){var other=e.target.value==='start'?'go':'start';var x=o.querySelector('input[value='+other+']');if(x)x.checked=false}$('od-e1').textContent='';upd()});
+ $('od-n1').onclick=function(){if(!chosen().length){$('od-e1').textContent='اختار باقة واحدة على الأقل.';return}go(2);$('od-name').focus()};
+ $('od-b2').onclick=function(){go(1)};
+ function msg(){var c=chosen(),t=total();var L=['السلام عليكم، أنا '+$('od-name').value.trim()+'.','عايز أطلب من بهجة | Bahga Studio:'];c.forEach(function(k){L.push('- باقة '+PK[k].n+' (ابتداءً من '+fmt(PK[k].p)+' ج.م، '+PK[k].u+')')});L.push('البراند: '+$('od-brand').value.trim());L.push('بيبيع: '+$('od-act').value.trim());var n=$('od-note').value.trim();if(n)L.push('ملاحظات: '+n);L.push('السعر النهائي بيتحدد بعد المراجعة.');return L.join('\n')}
+ $('od-n2').onclick=function(){var f=[['od-name','اكتب اسمك.'],['od-brand','اكتب اسم البراند.'],['od-act','اكتب بتبيع إيه.']];for(var i=0;i<f.length;i++){if(!$(f[i][0]).value.trim()){$('od-e2').textContent=f[i][1];$(f[i][0]).focus();return}}$('od-e2').textContent='';
+  var c=chosen(),t=total();var rows=c.map(function(k){return '<div><span>باقة '+PK[k].n+'</span><b>'+fmt(PK[k].p)+' ج.م · '+PK[k].u+'</b></div>'}).join('');
+  var esc=function(s){return s.replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})};
+  rows+='<div><span>الاسم</span><b>'+esc($('od-name').value.trim())+'</b></div><div><span>البراند</span><b>'+esc($('od-brand').value.trim())+'</b></div><div><span>النشاط</span><b>'+esc($('od-act').value.trim())+'</b></div>';var nn=$('od-note').value.trim();if(nn)rows+='<div><span>ملاحظات</span><b>'+esc(nn)+'</b></div>';
+  $('od-sum').innerHTML=rows;$('od-wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg());go(3)};
+ $('od-b3').onclick=function(){go(2)};
+ upd();return true}
+var tries=0,iv=setInterval(function(){tries++;if(init()||tries>100)clearInterval(iv)},100);
+})();
+</script></body></html>
